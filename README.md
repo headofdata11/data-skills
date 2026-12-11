@@ -10,7 +10,7 @@ Analytics teams spend a lot of time decoding raw tables with cryptic names and u
 |-------|--------------|
 | [data-naming-conventions](skills/data-naming-conventions/SKILL.md) | Helps Claude design and review tables with clear names, predictable types and safe schema changes |
 
-Not using Claude? The [full conventions](skills/data-naming-conventions/references/naming-conventions.md) work on their own.
+Not using Claude? You can read [the conventions](skills/data-naming-conventions/SKILL.md) as a normal guide.
 
 ## Install
 
@@ -30,7 +30,7 @@ Start a new Claude Code session, then ask something like:
 
 ## Guidance, not enforcement
 
-These skills are proposals. Claude will usually follow them, but there is no guarantee. For anything business-critical, add automated checks to your pull requests and make them required, so a bad change can't be merged. See [what to check](skills/data-naming-conventions/references/naming-conventions.md#8-guidance-is-not-enforcement).
+These skills are proposals. Claude will usually follow them, but there is no guarantee. For anything business-critical, add automated checks to your pull requests and make them required, so a bad change can't be merged. See [what to check](skills/data-naming-conventions/SKILL.md#8-guidance-is-not-enforcement).
 
 ## License
 
