@@ -1,9 +1,9 @@
 ---
-name: data-naming-conventions
+name: data-conventions
 description: Use when designing, naming, reviewing or changing database tables and fields, especially when building a new app or internal tool.
 ---
 
-# Data Naming & Schema Conventions
+# Data Conventions
 
 **Audience:** teams building software in-house, and any AI assistant that proposes its table structure.
 

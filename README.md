@@ -8,9 +8,9 @@ Analytics teams spend a lot of time decoding raw tables with cryptic names and u
 
 | Skill | What it does |
 |-------|--------------|
-| [data-naming-conventions](skills/data-naming-conventions/SKILL.md) | Helps Claude design and review tables with clear names, predictable types and safe schema changes |
+| [data-conventions](skills/data-conventions/SKILL.md) | Helps Claude design and review tables with clear names, predictable types and safe schema changes |
 
-Not using Claude? You can read [the conventions](skills/data-naming-conventions/SKILL.md) as a normal guide.
+Not using Claude? You can read [the conventions](skills/data-conventions/SKILL.md) as a normal guide.
 
 ## Install
 
@@ -19,18 +19,18 @@ For Claude Code, on macOS or Linux:
 ```bash
 git clone https://github.com/headofdata11/data-standards.git
 mkdir -p ~/.claude/skills
-cp -R data-standards/skills/data-naming-conventions ~/.claude/skills/
+cp -R data-standards/skills/data-conventions ~/.claude/skills/
 ```
 
 Start a new Claude Code session, then ask something like:
 
-> Design the tables for our order system using the data naming conventions.
+> Design the tables for our order system using the data conventions.
 
-> Review this CREATE TABLE statement against the data naming conventions.
+> Review this CREATE TABLE statement against the data conventions.
 
 ## Guidance, not enforcement
 
-These skills are proposals. Claude will usually follow them, but there is no guarantee. For anything business-critical, add automated checks to your pull requests and make them required, so a bad change can't be merged. See [what to check](skills/data-naming-conventions/SKILL.md#8-guidance-is-not-enforcement).
+These skills are proposals. Claude will usually follow them, but there is no guarantee. For anything business-critical, add automated checks to your pull requests and make them required, so a bad change can't be merged. See [what to check](skills/data-conventions/SKILL.md#8-guidance-is-not-enforcement).
 
 ## License
 
