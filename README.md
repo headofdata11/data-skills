@@ -1,8 +1,8 @@
-# data-standards
+# data-skills
 
-Reusable standards for creating clean data at the source, packaged as Claude skills.
+Reusable Claude skills for data topics, starting with clean data at the source.
 
-Analytics teams spend a lot of time decoding raw tables with cryptic names and unclear types. When a company builds its own software in-house, it can design the data properly from the start. These standards make that easier.
+Analytics teams spend a lot of time decoding raw tables with cryptic names and unclear types. When a company builds its own software in-house, it can design the data properly from the start. The first skill makes that easier.
 
 ## Skills
 
@@ -17,9 +17,9 @@ Not using Claude? You can read [the conventions](skills/data-conventions/SKILL.m
 For Claude Code, on macOS or Linux:
 
 ```bash
-git clone https://github.com/headofdata11/data-standards.git
+git clone https://github.com/headofdata11/data-skills.git
 mkdir -p ~/.claude/skills
-cp -R data-standards/skills/data-conventions ~/.claude/skills/
+cp -R data-skills/skills/data-conventions ~/.claude/skills/
 ```
 
 Start a new Claude Code session, then ask something like:
