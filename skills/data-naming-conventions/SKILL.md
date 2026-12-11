@@ -1,13 +1,13 @@
 ---
 name: data-naming-conventions
-description: Use when designing, reviewing or changing database tables for an in-house system - naming tables and fields, writing CREATE TABLE statements or migrations, choosing data types, keys or status values, documenting a schema, or announcing a schema change.
+description: Use when designing, naming, reviewing or changing database tables and fields, especially when building a new app or internal tool.
 ---
 
 # Data Naming & Schema Conventions
 
 **Audience:** teams building software in-house, and any AI assistant that proposes its table structure.
 
-The source system stores **raw, complete operational data**. KPI logic (revenue definitions, "is this an active customer", etc.) stays in the transformation layer. The source system's job is to record facts cleanly and consistently. These conventions exist so that its tables can be loaded into a data warehouse with as little renaming and cleaning as possible.
+The source system stores **raw, complete operational data**. KPI logic (revenue definitions, "is this an active customer", etc.) stays in the transformation layer. The source system's job is to record facts cleanly and consistently. These conventions exist so that its tables need as little renaming and cleaning as possible after they are loaded into a data warehouse.
 
 Rules use **MUST / SHOULD** so they are easy to check. If the source system needs to break a MUST, tell the data team and any other dependent team first.
 
