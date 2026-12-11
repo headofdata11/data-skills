@@ -33,7 +33,7 @@ Read [references/naming-conventions.md](references/naming-conventions.md) before
 1. Read the full conventions.
 2. Write the tables, following every MUST.
 3. Check the result against each section of the conventions and fix what fails.
-4. Fill in [templates/data-dictionary.md](templates/data-dictionary.md) for each table. Mark personal data.
+4. Add a data dictionary entry for each table: field, type, description, owner. Mark personal data.
 5. If a rule has to be broken, say which one and why.
 
 ## Reviewing a schema
@@ -42,7 +42,7 @@ Report each problem as: current name, rule broken, suggested name. List MUST vio
 
 ## Changing a live schema
 
-Fill in [templates/schema-change-notice.md](templates/schema-change-notice.md) before the change ships. New or removed status values count as schema changes.
+Before the change ships, write a short notice for the data team and any other dependent team: table, field, what changes, old and new, date. New or removed status values count as schema changes.
 
 ## Guidance is not enforcement
 

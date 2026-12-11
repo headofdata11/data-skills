@@ -10,7 +10,7 @@ Analytics teams spend a lot of time decoding raw tables with cryptic names and u
 |-------|--------------|
 | [data-naming-conventions](skills/data-naming-conventions/SKILL.md) | Helps Claude design and review tables with clear names, predictable types and safe schema changes |
 
-Not using Claude? The [full conventions](skills/data-naming-conventions/references/naming-conventions.md) and the [templates](skills/data-naming-conventions/templates) work on their own.
+Not using Claude? The [full conventions](skills/data-naming-conventions/references/naming-conventions.md) work on their own.
 
 ## Install
 
